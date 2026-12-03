@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Lista de la Compra</string>
+    <string name="hint_nombre">Nombre del artículo</string>
+    <string name="hint_cantidad">Cantidad</string>
+    <string name="btn_anadir">Añadir</string>
+    <string name="menu_anadir">Añadir artículo</string>
+    <string name="menu_eliminar">Eliminar artículo</string>
+    <string name="error_campos">Rellena nombre y cantidad</string>
+    <string name="cat_general">General</string>
+    <string name="cat_fruta">Fruta</string>
+    <string name="cat_lacteos">Lácteos</string>
+    <string name="cat_panaderia">Panadería</string>
+</resources>
