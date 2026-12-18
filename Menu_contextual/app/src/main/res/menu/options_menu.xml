@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/ajustes"
+        android:title="Ajustes"/>
+
+    <item
+        android:id="@+id/ayuda"
+        android:title="Ayuda"/>
+
+    <item
+        android:id="@+id/salir"
+        android:title="Salir"/>
+
+    <item
+        android:id="@+id/mas"
+        android:title="Mas Opciones">
+        <menu>
+            <item
+                android:id="@+id/informacion"
+                android:title="Informacion"/>
+
+            <item
+                android:id="@+id/acerca"
+                android:title="Acerca de"/>
+        </menu>
+    </item>
+
+</menu>
